@@ -1,0 +1,104 @@
+/* Colors and fonts */
+
+
+body {
+	background: #F7F9FO;
+	color: #575F7D;
+	font-family: "Lora", serif;
+	font-size: normal;
+	font-weight: Lighter;
+	text-align: center;
+}
+h1, h2, h3 {
+	font-family: "Roboto", sans-serif;
+	text-align: center;
+}
+h1{
+	color: #575F7D;
+	font-size: 32px;
+	font-weight: 900;
+}
+h2 {
+	color: #7ECE90;
+	font-size: 20px;
+	font-weight: Lighter;
+	font-weight: 500;
+}
+
+a {
+	text-decoration: none;
+	color: #6B72E1;
+	font-weight: Lighter;
+}
+a:hover {
+	color: black;
+}
+
+div{
+	background: white;
+	border-radius : 4px;
+	margin: 50px;
+	padding: 60px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+img {
+	width: 150px;
+	height: 150px;
+	object-fit: cover;
+	margin-botom: 50px;
+	border-radius: 50%;
+	border: 3px solid white;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 50px;
+}
+
+ul li {
+	width: 100px;
+	height: 59px;
+	object-fit: contain;
+	border-radius: 0;
+	border: none;
+	box-shadow: none;
+	margin: 0;
+}
+
+.btn-blue {
+	display: inline-block;
+	background-color: blueviolet;
+	color: white;
+	padding: 12px 20px;
+	border-radius: 4px;
+	text-decoration: none;
+	font-weight: 600;
+	transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover;{
+	background-color: #5a52d6;
+}
+
+.social-icons {
+	list-style: none;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+}
+
+.social-icons i {
+	font-size: 30px;
+	color: #6C63FF;
+	transition: transform 0.2s ease;
+}
+
+.social-icons i:hover {
+	transform: scale(1.2);
+}
+
+
+
+
